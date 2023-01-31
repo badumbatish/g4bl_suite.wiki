@@ -112,7 +112,7 @@ This is equivalent to running the following command manually 15 times (or god fo
 g4bl Pion_Line_BeamEllipse.g4bl _meanMomentum=... _meanXp=...
 ```
 
-You will have these files in the file that you run your g4bl command.
+You will have these files in the file directory that you run your g4bl command.
 ```
 jjsm@Jasmines-MacBook-Air fermi_proj % ls det*.txt 
 det1|P100|xp-0.2.txt    det1|P100|xp0.4.txt     det1|P200|xp-0.4.txt    det1|P200|xp0.txt       det1|P300|xp0.2.txt
