@@ -1,4 +1,6 @@
-Ever wish you were able to tell your computer to parallel process different configurations of parameters of your G4Beamline file by just telling it: "Here are:"
+Ever wish you were able to tell your computer to parallel process different configurations of parameters of your G4Beamline file overnight so you can go to sleep peacefully and wake up with fresh data to process
+
+Just telling it: "Hey hey hey, here are:"
 * The full path of my g4bl command
 * The g4bl file I want you to run
 * A python dictionary that comprises of the parameters and lists of their possible values.
@@ -12,6 +14,8 @@ def automate(cmd: str, param_dict: dict, file_name : str, process_count = 1, chu
 
 # Explanation
 The automate() function uses run_command(), generate_args() as helper functions, and multiprocessing, itertools, and subprocess as its library.
+
+The helper function run_command() doesn't output anything to the terminal. It uses subprocess.run(args,stdout=subprocess.DEVNULL). Readers are advised to test out their g4bl file on low statistics first to make sure the file runs perfectly before using automate().
 
 The automate() function doesn't care for existing files as it doesn't know how a detector is named. It will run the commands, rewriting the files. Be advised not to waste computing energy by reruning automate() when dealing with high statistics computation on supercomputers.
 
