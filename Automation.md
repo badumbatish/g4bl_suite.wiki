@@ -84,10 +84,9 @@ param_dict = {
     }
 ```
 
-Then starts with a boolean check that you are main, and execute the automate() function if true: 
+Execute the automate() function:
 ```python
-if __name__ == '__main__':
-    plot.automate("/Applications/G4beamline-3.08.app/Contents/MacOS/g4bl", 
+plot.automate("/Applications/G4beamline-3.08.app/Contents/MacOS/g4bl", 
                     param_dict=param_dict,
                     file_name = "Pion_Line_BeamEllipse.g4bl",
                     process_count=4)
