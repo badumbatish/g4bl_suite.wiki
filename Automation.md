@@ -5,11 +5,11 @@ Just telling it: "Hey hey hey, here are:"
 * The g4bl file I want you to run
 * A python dictionary that comprises of the parameters and lists of their possible values.
 * [Optional] The number of process I want my computer to spawn.
-* [Optional] How many tasks I want assigned to each process.
+* [Optional] How many cores should each G4BLMPI batch run
 
 Well, here comes 
 ```python
-def automate(cmd: str, param_dict: dict, file_name : str, process_count = 1, chunksize = 1)
+def automate(cmd: str, param_dict: dict, file_name : str,total_process_count = 1, mpi_count = None):
 ```
 
 # Explanation
@@ -90,7 +90,7 @@ if __name__ == '__main__':
     plot.automate("/Applications/G4beamline-3.08.app/Contents/MacOS/g4bl", 
                     param_dict=param_dict,
                     file_name = "Pion_Line_BeamEllipse.g4bl",
-                    process_count=4,chunksize=4)
+                    process_count=4)
 ```
 
 ## And that's it
