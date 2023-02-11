@@ -3,7 +3,7 @@ Ever wish you were able to tell your computer to parallel process different conf
 Just telling it: "Hey hey hey, here are:"
 * The full path of my g4bl command
 * The g4bl file I want you to run
-* A python dictionary that comprises of the parameters and lists of their possible values.
+* A python dictionary that comprises of the parameters and lists (or tuples of lists) of their possible values.
 * [Optional] The number of process I want my computer to spawn.
 * [Optional] How many cores should each G4BLMPI batch run
 
