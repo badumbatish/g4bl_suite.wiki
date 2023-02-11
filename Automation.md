@@ -93,7 +93,7 @@ if __name__ == '__main__':
                     process_count=4)
 ```
 
-## And that's it
+## And that's it (Outdated)
 When you run this python program, below is its output ( I run it through vscode):
 ```
 jjsm@Jasmines-MacBook-Air fermi_proj % /usr/local/bin/python3 /Users/jjsm/Documents/FERMI_LAB_INTERNSHIP/fermi_proj/main.py
