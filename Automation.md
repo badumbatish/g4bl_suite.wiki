@@ -27,9 +27,9 @@ For data processing of multiple files, users can use itertools.product() to outp
 
 In this example, I want to run my **Pion_Line_BeamEllipse.g4bl** program 15 times, each with different combinations of mean momentum and mean angle of x axis of a gaussian beam.
 
-The possible value for the mean momentum is [100,200,300].
+The possible value for the mean momentum is `[100,200,300]`.
 
-The possible value for the mean angle is [-0.4,-0.2,0,0.2,0.4] (with gaussian type beam, negative means uniform distribution).
+The possible value for the mean angle is `[-0.4,-0.2,0,0.2,0.4]` (with gaussian type beam, negative means uniform distribution).
 
 ## g4bl Set up
 ### Parameters
