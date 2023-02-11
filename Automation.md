@@ -32,7 +32,7 @@ The possible value for the mean momentum is `[100,200,300]`.
 The possible value for the mean angle is `[-0.4,-0.2,0,0.2,0.4]` (with gaussian type beam, negative means uniform distribution).
 
 ## g4bl Set up
-### Parameters
+### Parameterization
 In this example
 * The parameter for the mean momentum is _meanMomentum
 * The parameter for the mean angle of the x-axis is _meanXp
